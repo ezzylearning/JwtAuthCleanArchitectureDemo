@@ -1,0 +1,6 @@
+@JwtAuthCleanArchitectureDemo.WebApi_HostAddress = http://localhost:5190
+
+GET {{JwtAuthCleanArchitectureDemo.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

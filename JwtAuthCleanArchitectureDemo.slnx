@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="JwtAuthCleanArchitectureDemo.Application/JwtAuthCleanArchitectureDemo.Application.csproj" />
+  <Project Path="JwtAuthCleanArchitectureDemo.Domain/JwtAuthCleanArchitectureDemo.Domain.csproj" />
+  <Project Path="JwtAuthCleanArchitectureDemo.Infrastructure/JwtAuthCleanArchitectureDemo.Infrastructure.csproj" />
+  <Project Path="JwtAuthCleanArchitectureDemo.WebApi/JwtAuthCleanArchitectureDemo.WebApi.csproj" Id="e624f50b-774c-4394-9b30-2222e2db5081" />
+</Solution>
